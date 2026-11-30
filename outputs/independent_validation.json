@@ -1,0 +1,121 @@
+{
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "comparison": {
+    "seed": 217,
+    "number_of_states": 100,
+    "state_range": [
+      0.1,
+      40
+    ],
+    "finite_difference_step": 1e-05,
+    "rhs_max_abs_difference": 1.1368683772161603e-13,
+    "jacobian_max_abs_difference": 0.0,
+    "jacobian_finite_difference_max_abs_difference": 1.2062379539656831e-08
+  },
+  "baseline_equilibria": [
+    {
+      "equilibrium": [
+        28.58313030021675,
+        2.5105413965516723,
+        23.134871886754407
+      ],
+      "residual_max_abs": 0.0,
+      "eigenvalues_real_imag": [
+        [
+          -0.5743656212947483,
+          0.0
+        ],
+        [
+          -0.00520221586838991,
+          0.10405009942349148
+        ],
+        [
+          -0.00520221586838991,
+          -0.10405009942349148
+        ]
+      ]
+    }
+  ],
+  "settings": {
+    "method": "DOP853",
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_step": 0.5,
+    "transient": 3000,
+    "duration": 5000,
+    "initial_state": [
+      10,
+      2,
+      5
+    ],
+    "initial_tangent": "(1,1,1)/sqrt(3)",
+    "renormalization_interval": 1
+  },
+  "cases": {
+    "baseline": {
+      "parameter_overrides": {},
+      "lle": -0.005078743183332687,
+      "last_half_lle": -0.00515965631094259,
+      "final_state": [
+        28.583130300216656,
+        2.510541396551681,
+        23.134871886754425
+      ]
+    },
+    "caption_e": {
+      "parameter_overrides": {
+        "s0": 4.5,
+        "L": 20,
+        "gamma": 5,
+        "m10": 0.1,
+        "Toptg2": 24,
+        "b4": 1.1,
+        "b1": 0.9
+      },
+      "lle": -3.928383468920634e-05,
+      "last_half_lle": -0.0004379108391338425,
+      "final_state": [
+        19.995983342811705,
+        0.00546596468575779,
+        19.0488283219259
+      ]
+    },
+    "caption_f": {
+      "parameter_overrides": {
+        "s0": 4.5,
+        "L": 20,
+        "gamma": 5,
+        "m10": 0.1,
+        "Toptg2": 24,
+        "b4": 1.1,
+        "b1": 1.1
+      },
+      "lle": -6.970034707329151e-05,
+      "last_half_lle": 0.00026466967086357415,
+      "final_state": [
+        19.9252771842433,
+        1.6797766020429663e-05,
+        36.962687190520754
+      ]
+    },
+    "caption_g": {
+      "parameter_overrides": {
+        "s0": 4.1,
+        "L": 20,
+        "gamma": 5,
+        "b1": 0.9,
+        "Toptg2": 24
+      },
+      "lle": 0.0087983110459941,
+      "last_half_lle": 0.009755625500416018,
+      "final_state": [
+        18.918815707478856,
+        0.4913344273507946,
+        29.529231120088
+      ]
+    }
+  }
+}

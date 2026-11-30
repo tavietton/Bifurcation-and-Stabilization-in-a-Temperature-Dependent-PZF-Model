@@ -1,0 +1,158 @@
+[
+  {
+    "parameter": "T",
+    "prcc": 0.7650170275738478,
+    "p_approx": 3.76990773126672e-188,
+    "decile_reversals": 0
+  },
+  {
+    "parameter": "s0",
+    "prcc": 0.08773996032417886,
+    "p_approx": 0.006116804002834825,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "Toptg1",
+    "prcc": -0.5221194281814042,
+    "p_approx": 2.747921126005606e-69,
+    "decile_reversals": 1
+  },
+  {
+    "parameter": "sigmaT",
+    "prcc": 0.11916513111668757,
+    "p_approx": 0.00019189585809258937,
+    "decile_reversals": 3
+  },
+  {
+    "parameter": "L",
+    "prcc": -0.0035379216681517053,
+    "p_approx": 0.9121475072218591,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "beta",
+    "prcc": -0.14430816275165517,
+    "p_approx": 6.069897621235315e-06,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "gamma",
+    "prcc": -0.0029291352064383385,
+    "p_approx": 0.9272183950741396,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "m10",
+    "prcc": -0.03394901758275076,
+    "p_approx": 0.2895983464690578,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "AE1",
+    "prcc": 0.03747400226548017,
+    "p_approx": 0.2423895616777259,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "n1",
+    "prcc": 0.025179621586406933,
+    "p_approx": 0.432248763114131,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "dTmax",
+    "prcc": 0.010509307739937312,
+    "p_approx": 0.7431074081977065,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "Tmaxd",
+    "prcc": 0.08495913916232066,
+    "p_approx": 0.007948601363907374,
+    "decile_reversals": 3
+  },
+  {
+    "parameter": "sigmad",
+    "prcc": -0.008050838418581969,
+    "p_approx": 0.801760812257013,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "b1",
+    "prcc": -0.06912177350296618,
+    "p_approx": 0.030916980507861194,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "b2",
+    "prcc": 0.14021332558519517,
+    "p_approx": 1.111466535395973e-05,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "b3",
+    "prcc": -0.12915418512348548,
+    "p_approx": 5.24089777780691e-05,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "k",
+    "prcc": -0.0732558137434321,
+    "p_approx": 0.022163635073170897,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "Toptg2",
+    "prcc": -0.5620345965162238,
+    "p_approx": 2.8055332783822754e-82,
+    "decile_reversals": 0
+  },
+  {
+    "parameter": "delta",
+    "prcc": -0.056891345684045566,
+    "p_approx": 0.07580033946495153,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "alpha",
+    "prcc": 0.006697332328071495,
+    "p_approx": 0.8345589274183759,
+    "decile_reversals": 4
+  },
+  {
+    "parameter": "phi",
+    "prcc": -0.0007794118502663158,
+    "p_approx": 0.9806085981888426,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "A",
+    "prcc": 0.014412681210330932,
+    "p_approx": 0.6530840891743341,
+    "decile_reversals": 5
+  },
+  {
+    "parameter": "b4",
+    "prcc": 0.13164281984214318,
+    "p_approx": 3.7359780510394535e-05,
+    "decile_reversals": 3
+  },
+  {
+    "parameter": "m20",
+    "prcc": -0.43893626664319557,
+    "p_approx": 3.508939460063597e-47,
+    "decile_reversals": 0
+  },
+  {
+    "parameter": "AE2",
+    "prcc": -0.001515536975043542,
+    "p_approx": 0.9623044551375717,
+    "decile_reversals": 6
+  },
+  {
+    "parameter": "n2",
+    "prcc": -0.0626197796406742,
+    "p_approx": 0.05061703769063883,
+    "decile_reversals": 3
+  }
+]
